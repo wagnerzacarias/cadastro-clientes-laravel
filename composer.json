@@ -1,0 +1,7 @@
+{
+  "name": "seu-usuario/cadastro-clientes-laravel",
+  "description": "Projeto esqueleto para cadastro de clientes",
+  "require": {
+    "php": ">=8.1"
+  }
+}
